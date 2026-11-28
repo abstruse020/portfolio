@@ -1,6 +1,6 @@
 ---
 title: "Machine learning-based prediction of heavy metal leaching efficiency from zinc metallurgical waste"
-authors: "Partha Pratim Mondal, Harsh Panday, Bradley Martin Guy, Soniya Dhiman, Shaikh Ziauddin Ahammad, Rohan Jain"
+authors: "Partha Pratim Mondal, Harsh Pandey, Bradley Martin Guy, Soniya Dhiman, Shaikh Ziauddin Ahammad, Rohan Jain"
 journal: "Chemical Engineering Journal: Green and Sustainable"
 year: 2026
 doi: "10.1016/j.cejgas.2026.100122"
